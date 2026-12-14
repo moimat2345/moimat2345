@@ -114,6 +114,7 @@
   <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
 </p>
 
 ### Tools I build with
@@ -134,6 +135,14 @@
   <img src="https://img.shields.io/badge/Make-427819?style=for-the-badge&logo=cmake&logoColor=white" alt="Make"/>
   <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim"/>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-356DAB?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/Node.js-3B7131?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Vite-6154C6?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Axum-263248?style=for-the-badge" alt="Axum"/>
+  <img src="https://img.shields.io/badge/Redis-A82929?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
+  <img src="https://img.shields.io/badge/Vitest-5F701C?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Playwright-237C44?style=for-the-badge" alt="Playwright"/>
 </p>
 
 ### What I’m learning
@@ -141,7 +150,7 @@
   <img src="https://img.shields.io/badge/C%2B%2B%20and%20STL-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ and STL"/>
   <img src="https://img.shields.io/badge/Network%20programming-5C6BC0?style=for-the-badge" alt="Network programming"/>
   <img src="https://img.shields.io/badge/SwiftUI%20for%20multiplayer%20apps-7E57C2?style=for-the-badge&logo=apple&logoColor=white" alt="SwiftUI for multiplayer apps"/>
-  <img src="https://img.shields.io/badge/Android%20development-26734D?style=for-the-badge&logo=android&logoColor=white" alt="Android development"/>
+  <img src="https://img.shields.io/badge/Native%20Android%20development-26734D?style=for-the-badge&logo=android&logoColor=white" alt="Native Android development"/>
 </p>
 
 ### AI & Machine Learning
@@ -167,8 +176,10 @@
       <br><br>
       <h3 style="color: #7E57C2;">Mono — Study Kits</h3>
       <p align="left" style="line-height: 1.8;">
-        Turn course notes, photos and PDFs into study notes, flashcards and quizzes.<br><br><strong>Available on iPhone and iPad:</strong> <a href="https://apps.apple.com/fr/app/mono-kits-de-r%C3%A9vision/id6785389052">App Store</a> • <a href="https://mono.academy/">mono.academy</a><br><br>
-        <strong>Tech Stack:</strong> <code>SwiftUI</code> • <code>TypeScript</code> • <code>Supabase</code>
+        Turn course notes, photos and PDFs into study notes, flashcards and quizzes. I’m also building the native Android version.<br><br><strong>Available on iPhone and iPad:</strong> <a href="https://apps.apple.com/fr/app/mono-kits-de-r%C3%A9vision/id6785389052">App Store</a> • <a href="https://mono.academy/">mono.academy</a><br><br>
+        <strong>iOS:</strong> Swift / SwiftUI<br>
+        <strong>Android (in development):</strong> Kotlin / Jetpack Compose<br>
+        <strong>Web &amp; API:</strong> TypeScript / Next.js • PostgreSQL • Supabase
       </p>
     </td>
   </tr>
@@ -178,8 +189,10 @@
       <br><br>
       <h3 style="color: #7E57C2;">Lokit — Global Live Quiz</h3>
       <p align="left" style="line-height: 1.8;">
-        I’m building a live quiz app where players around the world can compete in the same game.<br><br>
-        <strong>Tech Stack:</strong> <code>SwiftUI</code>
+        I’m building a daily live quiz for web and iPhone: players around the world get the same questions at the same time, and the first wrong or missed answer locks their score.<br><br>
+        <strong>iOS:</strong> Swift / SwiftUI<br>
+        <strong>Web:</strong> TypeScript / React / Vite<br>
+        <strong>Game server:</strong> Rust / Axum • PostgreSQL • Redis
       </p>
     </td>
   </tr>
@@ -187,9 +200,9 @@
     <td align="center" width="800" style="border-radius: 12px;">
       <img src="https://img.shields.io/badge/IN%20DEVELOPMENT-7E57C2?style=for-the-badge" alt="IN DEVELOPMENT"/>
       <br><br>
-      <h3 style="color: #7E57C2;">Luxis AI</h3>
+      <h3 style="color: #7E57C2;">Luxys Pay</h3>
       <p align="left" style="line-height: 1.8;">
-        A project I started with a teammate at a hackathon and am continuing to develop.
+        A digital payments prototype I started with a teammate at a hackathon and am continuing to develop.
       </p>
     </td>
   </tr>
