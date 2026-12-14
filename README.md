@@ -10,14 +10,17 @@ I’m a developer at **42 Bangkok**. I build iOS apps, web tools and small proje
 
 - **[Mono](https://mono.academy/)** · **[Download on the App Store](https://apps.apple.com/fr/app/mono-kits-de-r%C3%A9vision/id6785389052)**  
   An iPhone and iPad app I built to turn course material into study notes, flashcards and quizzes.
-- **[Merea Quiz](https://www.lokit.online/)**  
-  A live multiplayer quiz for the web, with a guest mode and a practice round.
 - **[Subnet Notes](https://github.com/moimat2345/NetPractice)**  
   An interactive trainer for IPv4, subnetting and routing, with progressive hints and a timed practice exam. Available in English and French.
 - **[42 Cours](https://github.com/moimat2345/42_cours)**  
   Bilingual guides for 42 projects, with interactive demos to help explain how the code works.
 - **[42 Logtime](https://github.com/moimat2345/hour_count_42)**  
   A dashboard for 42 students to see their campus hours and plan the rest of the month.
+
+## In development
+
+- **Lokit**: a global live quiz app where players around the world can compete in the same quiz.
+- **Luxis AI**: a project I started with a teammate at a hackathon and am continuing to develop.
 
 ## Past projects
 
