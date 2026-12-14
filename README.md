@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,20,24,26&height=180&section=header&text=Matéo%20Nuskovski&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=42%20Bangkok%20Student%20%7C%20iOS%2C%20Web%20%26%20Systems&descAlignY=58&descSize=18"/>
+<img width="100%" src="./assets/profile-header.svg" alt="Matéo Nuskovski · 42 Bangkok Student · iOS, Web &amp; Systems"/>
 
 <br>
 
@@ -23,8 +23,8 @@
 ## About Me
 
 <div align="center">
-  <a href="https://github.com/oakoudad/badge42">
-    <img src="https://badge.mediaplus.ma/greenbinary/matnusko?1337Badge=off&UM6P=off" alt="matnusko's 42 stats" width="800"/>
+  <a href="#42-projects-portfolio">
+    <img src="./assets/42-bangkok-card.svg" alt="42 Bangkok · matnusko · Common Core since September 2025" width="800"/>
   </a>
 </div>
 
