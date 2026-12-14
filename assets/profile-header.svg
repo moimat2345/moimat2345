@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="title description">
+  <title id="title">Matéo Nuskovski</title>
+  <desc id="description">42 Bangkok Student · iOS, Web and Systems</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#30377D"/>
+      <stop offset=".54" stop-color="#6451AB"/>
+      <stop offset="1" stop-color="#694097"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1000v138c-175 5-231 42-396 41S292 142 0 167Z"/>
+  <path fill="#B2A2F0" opacity=".22" d="M0 127c185-18 313 38 500 33s316-51 500-50v28c-175 5-231 42-396 41S292 142 0 167Z">
+    <animate attributeName="opacity" values=".22;.43;.22" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#fff" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="500" y="71" font-size="54" font-weight="700">Matéo Nuskovski</text>
+    <text x="500" y="114" font-size="24">42 Bangkok Student · iOS, Web &amp; Systems</text>
+  </g>
+</svg>
