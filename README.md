@@ -1,354 +1,41 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,20,24,26&height=180&section=header&text=Matéo%20Nuskovski&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=42%20Bangkok%20Student%20|%20Level%204%20|%20System%20Programmer&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,20,24,26&height=180&section=header&text=Matéo%20Nuskovski&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=42%20Bangkok%20Student%20%7C%20iOS%2C%20Web%20%26%20Systems&descAlignY=58&descSize=18"/>
 
-<br>
-
-<!-- Status Badge -->
-<p>
-  <img src="https://img.shields.io/badge/42_Bangkok_Student-5C6BC0?style=for-the-badge&logo=42&logoColor=white" alt="42 Student"/>
-  <img src="https://img.shields.io/badge/Available_for_Collaboration-7E57C2?style=for-the-badge&logoColor=white" alt="Open to Collaborate"/>
-</p>
-
-<br>
-
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=300&size=18&duration=3500&pause=1000&color=8B7FB8&center=true&vCenter=true&multiline=true&repeat=true&width=580&height=80&lines=Passionate+about+creation+and+automation;Fast+learner+%7C+Always+evolving;Building+AI-powered+applications" alt="Typing SVG" /></a>
-
----
-
-## About Me
-
-<div align="center">
-  <a href="https://github.com/oakoudad/badge42">
-    <img src="https://badge.mediaplus.ma/greenbinary/matnusko?1337Badge=off&UM6P=off" alt="matnusko's 42 stats" width="800"/>
-  </a>
-</div>
-
-<br>
-
-<br>
-
-<table align="center">
-<tr>
-<td>
-
-### 🚀 What I Love
-
-- **Algorithms** - Solving complex problems efficiently
-- **System Programming** - Low-level optimization & performance
-- **Automation** - Making life easier through code
-- **AI/LLM** - Building intelligent applications
-
-</td>
-<td>
-
-### 🌍 About Me
-
-- 🇫🇷 **From:** France
-- 🇹🇭 **Based in:** Thailand
-- 🎓 **School:** 42 Bangkok
-- 👤 **Login:** matnusko
-
-</td>
-</tr>
-</table>
-
-<br>
-
-### 💼 Looking for opportunities in
-
-<p align="center">
-<img src="https://img.shields.io/badge/Backend_Development-5C6BC0?style=for-the-badge" alt="Backend"/>
-<img src="https://img.shields.io/badge/System_Programming-7E57C2?style=for-the-badge" alt="System"/>
-<img src="https://img.shields.io/badge/AI/ML_Engineering-9575CD?style=for-the-badge" alt="AI/ML"/>
-<img src="https://img.shields.io/badge/Full--stack_Development-7986CB?style=for-the-badge" alt="Fullstack"/>
-<img src="https://img.shields.io/badge/Automation-AB47BC?style=for-the-badge" alt="Automation"/>
-</p>
-
-<br>
-
-> **🎯 Currently:** Building AI-powered automation tools & training LLMs
-> **💡 Approach:** Dedicated to what I do and always learning as much as possible
-
----
-
-## Education
-
-<table align="center">
-<tr>
-<td align="center" width="120">
-<img src="https://img.shields.io/badge/42-000000?style=for-the-badge&logo=42&logoColor=white" alt="42"/>
-<br><br>
-<img src="https://img.shields.io/badge/Level-4-5C6BC0?style=for-the-badge&logoColor=white" alt="Level 4"/>
-</td>
-<td width="650">
-
-### 42 Bangkok - Common Core Program
-
-**📅 Timeline:** `September 2025 - July 2026 (Expected)`
-
-**💻 Main Focus:** System Programming, Algorithms, Unix/Linux Systems
-
-**Core Technologies:** C • C++ • Unix/Linux • Shell • Git • Docker
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack & Skills
-
-### Proficient
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
-
-### Comfortable With
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Make-427819?style=for-the-badge&logo=cmake&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white"/>
-</p>
-
-### Exploring
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white"/>
-</p>
-
-### AI & Machine Learning
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-00A67E?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ONNX_Runtime-7B7B7B?style=for-the-badge&logo=onnx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLM_APIs-A78BFA?style=for-the-badge&logo=openai&logoColor=white"/>
-</p>
-
----
-
-## Currently Building
-
-<div align="center">
-
-<table align="center">
-  <tr>
-    <td align="center" width="800" style="border-radius: 12px;">
-      <img src="https://img.shields.io/badge/CURRENTLY_BUILDING-EF5350?style=for-the-badge&logoColor=white" alt="Currently Building"/>
-      <br><br>
-      <h3 style="color: #7E57C2;">Velora — AI-Powered CRM & Email Automation</h3>
-      <p align="left" style="line-height: 1.8;">
-        Building a SaaS that automates B2B email communication using AI. Connect your inbox, open Telegram, and let AI classify, route and draft replies automatically.<br><br>
-        &nbsp;&nbsp;• AI email classification, routing & reply drafting<br>
-        &nbsp;&nbsp;• Telegram AI secretary — approve drafts in natural language<br>
-        &nbsp;&nbsp;• Web dashboard with CRM (contacts, catalog, analytics)<br>
-        &nbsp;&nbsp;• Self-serve onboarding in 2 clicks<br>
-        <br>
-        <strong>Status:</strong> <img src="https://img.shields.io/badge/90%25_COMPLETE-4CAF50?style=for-the-badge&logoColor=white" alt="90% Complete"/><br><br>
-        <strong>Live at:</strong> <a href="https://getvelora.info">https://getvelora.info</a><br><br>
-        <strong>Tech Stack:</strong> <code>Python</code> • <code>Next.js</code> • <code>FastAPI</code> • <code>Supabase</code> • <code>Telegram Bot API</code> • <code>Gemini</code> • <code>Claude API</code> • <code>Vercel</code>
-      </p>
-    </td>
-  </tr>
-</table>
+I’m a developer at **42 Bangkok**. I build iOS apps, web tools and small projects that make everyday tasks easier.
 
 </div>
 
----
+## Featured projects
 
-## Personal Projects Portfolio
+- **[Mono](https://mono.academy/)** · **[Download on the App Store](https://apps.apple.com/fr/app/mono-kits-de-r%C3%A9vision/id6785389052)**  
+  An iPhone and iPad app I built to turn course material into study notes, flashcards and quizzes.
+- **[Merea Quiz](https://www.lokit.online/)**  
+  A live multiplayer quiz for the web, with a guest mode and a practice round.
+- **[Subnet Notes](https://github.com/moimat2345/NetPractice)**  
+  An interactive trainer for IPv4, subnetting and routing, with progressive hints and a timed practice exam. Available in English and French.
+- **[42 Cours](https://github.com/moimat2345/42_cours)**  
+  Bilingual guides for 42 projects, with interactive demos to help explain how the code works.
+- **[42 Logtime](https://github.com/moimat2345/hour_count_42)**  
+  A dashboard for 42 students to see their campus hours and plan the rest of the month.
 
-<table align="center">
-  <tr>
-    <td align="center" width="280">
-      <a href="https://github.com/moimat2345/local-webcam-emotion-gesture-detector">
-        <img src="https://img.shields.io/badge/Emotion_&_Gesture_Detector-9575CD?style=for-the-badge&logoColor=white" alt="Emotion Detector"/>
-        <br><br><b>Emotion & Gesture Detector</b>
-      </a>
-      <br><br>
-      <sub>Real-time webcam analysis with MediaPipe & CNN — fully offline</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MediaPipe-00A67E?style=for-the-badge&logo=google&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-    </td>
-    <td align="center" width="280">
-      <a href="https://github.com/moimat2345/auto_commit_comment">
-        <img src="https://img.shields.io/badge/Auto_Push-AB47BC?style=for-the-badge&logoColor=white" alt="Auto Push"/>
-        <br><br><b>Auto Push</b>
-      </a>
-      <br><br>
-      <sub>AI-powered git commit messages using Claude — one command to commit & push with clean comment</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Claude_API-A78BFA?style=for-the-badge&logo=anthropic&logoColor=white"/>
-    </td>
-    <td align="center" width="280">
-      <a href="https://github.com/moimat2345/code_stats">
-        <img src="https://img.shields.io/badge/Code_Stats-7986CB?style=for-the-badge&logoColor=white" alt="Code Stats"/>
-        <br><br><b>Code Stats</b>
-      </a>
-      <br><br>
-      <sub>Fast CLI tool for codebase language statistics — like GitHub Linguist, but local</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-    </td>
-	</tr>
-	<tr>
-    <td align="center" width="280">
-      <a href="https://github.com/moimat2345/Todo-app-in-swift">
-        <img src="https://img.shields.io/badge/Todo_App-7E57C2?style=for-the-badge&logoColor=white" alt="Todo App"/>
-        <br><br><b>Todo App in Swift</b>
-      </a>
-      <br><br>
-      <sub>Native macOS/iOS app with SwiftUI & CoreData — zero dependencies</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=apple&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CoreData-34C759?style=for-the-badge&logo=apple&logoColor=white"/>
-    </td>
-    <td align="center" width="280">
-      <a href="https://github.com/moimat2345/password_generator_in_rust">
-        <img src="https://img.shields.io/badge/Password_Generator-5C6BC0?style=for-the-badge&logoColor=white" alt="Password Generator"/>
-        <br><br><b>Password Generator</b>
-      </a>
-      <br><br>
-      <sub>Secure CLI password generator in Rust — minimal dependencies</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+## Past projects
 
----
+- **Velora** · Completed, no longer in development. I built a B2B email automation tool that sorted messages, drafted replies, and let users approve them in Telegram. It also included a web dashboard for contacts, products and quotes.
 
-## 42 Projects Portfolio
+## Small tools and experiments
 
-<table align="center">
-  <tr>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/Libft">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/libftm.png" alt="libft" width="125"/>
-        <br><b>📚 Libft</b>
-      </a>
-      <br>
-      <sub>Your first C library</sub>
-      <br>
-      <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/ft_printf">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/ft_printfm.png" alt="printf" width="125"/>
-        <br><b>🖨️ ft_printf</b>
-      </a>
-      <br>
-      <sub>Recode printf function</sub>
-      <br>
-      <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/Get_next_line">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/get_next_linem.png" alt="GNL" width="125"/>
-        <br><b>📖 Get Next Line</b>
-      </a>
-      <br>
-      <sub>Reading a line from a fd</sub>
-      <br>
-      <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/born2beroot">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/born2berootm.png" alt="Born2beRoot" width="125"/>
-        <br><b>🖥️ Born2beRoot</b>
-      </a>
-      <br>
-      <sub>System administration</sub>
-      <br>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
-    </td>
-  </tr>
+- **[Auto Push](https://github.com/moimat2345/auto_push)** and **[Code Stats](https://github.com/moimat2345/code_stats)**: Rust CLI tools for generating commit messages and inspecting the makeup of a codebase.
+- **[Emotion & Gesture Detector](https://github.com/moimat2345/local-webcam-emotion-gesture-detector)**: an offline webcam experiment with OpenCV and MediaPipe.
+- **[SwiftUI Todo](https://github.com/moimat2345/Todo-app-in-swift)** and **[Rust Password Generator](https://github.com/moimat2345/password_generator_in_rust)**: small projects for learning native app development and CLI design.
 
-  <tr>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/pipex">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/pipexm.png" alt="pipex" width="125"/>
-        <br><b>🔗 Pipex</b>
-      </a>
-      <br>
-      <sub>Pipe & process management</sub>
-      <br>
-      <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/fractol">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/fract-olm.png" alt="fractol" width="125"/>
-        <br><b>🌀 Fract-ol</b>
-      </a>
-      <br>
-      <sub>Fractal exploration</sub>
-      <br>
-      <img src="https://img.shields.io/badge/Graphics-FF6B6B?style=flat"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/Push_swap">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/push_swapm.png" alt="push_swap" width="125"/>
-        <br><b>🔄 Push Swap</b>
-      </a>
-      <br>
-      <sub>Sort data on a stack</sub>
-      <br>
-      <img src="https://img.shields.io/badge/Algorithm-A78BFA?style=flat"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/Philosophers">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/philosophersm.png" alt="Philosophers" width="125"/>
-        <br><b>🍝 Philosophers</b>
-      </a>
-      <br>
-      <sub>Threading & mutexes</sub>
-      <br>
-      <img src="https://img.shields.io/badge/Threads-7C3AED?style=flat"/>
-    </td>
-  </tr>
+## At 42 Bangkok
 
-  <tr>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/Minishell">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/minishelln.png" alt="Minishell" width="125"/>
-        <br><b>💻 Minishell</b>
-      </a>
-      <br>
-      <sub>Build your own shell</sub>
-      <br>
-      <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white"/>
-    </td>
-    <td align="center" width="200">
-      <a href="https://github.com/moimat2345/CPP_Modules">
-        <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/cppe.png" alt="CPP" width="125"/>
-        <br><b>➕ CPP Modules</b>
-      </a>
-      <br>
-      <sub>Introduction to C++</sub>
-      <br>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+I’m working through the Common Core, with a focus on C, C++, Unix and networking.
 
----
+[Libft](https://github.com/moimat2345/Libft) · [ft_printf](https://github.com/moimat2345/ft_printf) · [Get Next Line](https://github.com/moimat2345/Get_next_line) · [Born2beRoot](https://github.com/moimat2345/born2beroot) · [Pipex](https://github.com/moimat2345/pipex) · [Fract-ol](https://github.com/moimat2345/fractol) · [Push Swap](https://github.com/moimat2345/Push_swap) · [Philosophers](https://github.com/moimat2345/Philosophers) · [Minishell](https://github.com/moimat2345/Minishell) · [C++ Modules](https://github.com/moimat2345/CPP_Modules)
+
+**Tools I work with:** Swift / SwiftUI, TypeScript / Next.js, Python / FastAPI, Rust, Git and Docker.
 
 ## Connect With Me
 
@@ -369,21 +56,3 @@
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
-
----
-
-<div align="center">
-
-### Quote of the Day
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=vue&border=true&borderColor=9575CD" alt="Random Dev Quote"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,20,24,27&height=120&section=footer"/>
-
-</div>
